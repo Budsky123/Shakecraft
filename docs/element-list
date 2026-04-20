@@ -1,0 +1,9 @@
+module:com.shakemaker
+com.shakemaker
+com.shakemaker.animation
+com.shakemaker.controller
+com.shakemaker.data
+com.shakemaker.model
+com.shakemaker.service
+com.shakemaker.view
+com.shakemaker.view.components

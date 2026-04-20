@@ -1,0 +1,248 @@
+/* Base styles (scaffold). */
+.root {
+    -fx-font-family: "System", "Segoe UI Emoji", "Apple Color Emoji";
+    -fx-background-color: linear-gradient(
+        to bottom right, #FFF7ED, #FDF2F8, #FAF5FF);
+}
+
+.view-title {
+    -fx-font-size: 28;
+    -fx-font-weight: 700;
+}
+
+.view-subtitle {
+    -fx-text-fill: #64748B;
+}
+
+.category-tab {
+    -fx-background-color: rgba(255,255,255,0.6);
+    -fx-background-radius: 12;
+    -fx-padding: 8 16;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 12;
+    -fx-cursor: hand;
+}
+
+.category-tab:selected {
+    -fx-background-color: #7C3AED;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 3);
+}
+
+.category-badge .label {
+    -fx-text-fill: white;
+    -fx-font-size: 10;
+}
+
+.category-badge .circle {
+    -fx-fill: #7C3AED;
+}
+
+.fruit-card {
+    -fx-background-color: rgba(255,255,255,0.7);
+    -fx-background-radius: 16;
+    -fx-border-color: transparent;
+    -fx-border-radius: 16;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 8, 0, 0, 2);
+}
+
+.fruit-name {
+    -fx-font-weight: 600;
+}
+
+.emoji-container {
+    -fx-pref-width: 84;
+    -fx-pref-height: 84;
+    -fx-background-radius: 16;
+    -fx-background-color: rgba(255,255,255,0.5);
+    -fx-alignment: center;
+}
+
+
+.fruit-card-actions {
+    -fx-padding: 6 0 0 0;
+}
+
+.fruit-amount {
+    -fx-font-weight: 600;
+    -fx-min-width: 24;
+    -fx-alignment: center;
+}
+
+.quantity-badge .circle {
+    -fx-fill: #7C3AED;
+}
+
+.quantity-badge-text {
+    -fx-text-fill: white;
+    -fx-font-size: 11;
+}
+
+.btn-primary {
+    -fx-background-color: #7C3AED;
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-padding: 8 14;
+    -fx-cursor: hand;
+}
+
+.btn-muted {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 12;
+    -fx-padding: 8 14;
+    -fx-cursor: hand;
+}
+
+.nutrition-panel {
+    -fx-background-color: rgba(255,255,255,0.7);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(255,255,255,0.5);
+    -fx-border-radius: 16;
+}
+
+.nutrient-row {
+    -fx-background-radius: 8;
+    -fx-padding: 4 8;
+}
+
+.bottom-bar {
+    -fx-background-color: rgba(255,255,255,0.6);
+    -fx-background-radius: 16;
+    -fx-padding: 12;
+    -fx-border-color: rgba(255,255,255,0.4);
+    -fx-border-radius: 16;
+}
+
+.chip {
+    -fx-background-color: rgba(255,255,255,0.9);
+    -fx-background-radius: 100;
+    -fx-padding: 6 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 4, 0, 0, 1);
+}
+
+.step-indicator {
+    -fx-background-color: rgba(255,255,255,0.6);
+    -fx-background-radius: 12;
+    -fx-padding: 6 12;
+}
+
+.step-indicator.active {
+    -fx-background-color: #7C3AED;
+    -fx-text-fill: white;
+}
+
+.milk-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 16;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 4, 0, 0, 2);
+}
+
+.milk-card.selected {
+    -fx-background-color: #7C3AED;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(124,58,237,0.3), 12, 0, 0, 4);
+}
+
+.milk-name {
+    -fx-font-weight: 600;
+}
+
+.milk-stats {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 11;
+}
+
+.milk-card.selected .milk-stats {
+    -fx-text-fill: white;
+}
+
+.milk-check-badge .circle {
+    -fx-fill: white;
+}
+
+.milk-check {
+    -fx-text-fill: #7C3AED;
+    -fx-font-weight: 700;
+}
+
+.amount-button {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 12;
+    -fx-padding: 10 16;
+    -fx-cursor: hand;
+}
+
+.amount-button:selected {
+    -fx-background-color: #7C3AED;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 6, 0, 0, 3);
+}
+
+.addon-row {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: transparent;
+}
+
+.addon-row.active {
+    -fx-background-color: rgba(124,58,237,0.05);
+    -fx-border-color: rgba(124,58,237,0.3);
+}
+
+.addon-name {
+    -fx-font-weight: 600;
+}
+
+.addon-meta {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 11;
+}
+
+.addon-amount {
+    -fx-font-weight: 600;
+    -fx-min-width: 28;
+    -fx-alignment: center;
+}
+
+.btn-gradient {
+    -fx-background-color: linear-gradient(to right, #8B5CF6, #EC4899);
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-padding: 10 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 12, 0, 0, 4);
+}
+
+.progress-bar-track {
+    -fx-background-color: rgba(0,0,0,0.05);
+    -fx-background-radius: 100;
+}
+
+.nutrient-bar-track {
+    -fx-background-color: #F3F4F6;
+    -fx-background-radius: 100;
+}
+
+.nutrient-bar-fill {
+    -fx-background-radius: 100;
+}
+
+.panel-title {
+    -fx-font-weight: 700;
+}
+
+.health-tip-box {
+    -fx-background-color: linear-gradient(to right, #F0FDF4, #ECFDF5);
+    -fx-background-radius: 12;
+    -fx-border-color: #BBF7D0;
+    -fx-border-radius: 12;
+    -fx-padding: 16;
+}
+
+.ingredient-line {
+    -fx-text-fill: #475569;
+}
